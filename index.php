@@ -1,23 +1,44 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Empresa</title>
-
+    <title>Body Prime</title>
 </head>
 <body>
-    <h1>JB Nails</h1>
-    <p>Bem vindo(a) ao site da empresa JB Nails. Aqui além do melhor preço da região, temos as melhores manicures, técnicas, e esmaltes de qualidades</p> 
+    <h1>Body Prime</h1>
+    <p>Melhor academia para você e sua família</p>
+   <?php 
+            $empresa = "Body Prime"; 
+            $ValorMen = 159.99;  
+            $DiasFun = 7; 
+            echo "O nome da Academia ideal para você é: $empresa<br>";
+            echo "O valor da nossa mensalidade mensal é de: $ValorMen<br>";
+            echo "Dias que a academia está funcionando/ativa: $DiasFun<br>";
+   ?>     
+    <br>
+    <h1>Cálculos da empresa</h1>
+    <?php 
+        $anoAtual = 2026; //Ano atual
+        $anoFundacao = 2000;  //Ano da fundação
+
+        $FunContrat = 30;  //Quantidade de funcionários contratados
+        $FunDemit = 10; //Quantidade de funcionários demitidos
+
+        $idadeEmpresa = $anoAtual - $anoFundacao;
+
+        $QuantFuncionarios = $FunContrat - $FunDemit;
+        
+        //Calculo aritmétrico com concatenação sobre quantos anos a empresa tem
+        echo "A empresa tem: ". $anoAtual - $anoFundacao. " anos<br>";
+
+        //Calculo artmétrico com concatenação sobre quantos funcionários tem atualmente
+        echo "Teria: ". $FunContrat + $FunDemit. " funcionários na empresa caso não tivesse ocorridos demissões:<br>";
+        
+        //Comparação
+        echo $QuantFuncionarios > 5 ? "Mais que 5":"Menor que 5";
+        
     
-    <?php //Aqui usamos o "<p>" para representar um paragrafo, neste caso usei para uma pequena introdução da minha empresa?>
-  
- 
-     <?php  echo "<strong>Manicure simples <br> Unha em gel <br> Banho em gel <br> Pedicure </strong>";
-     ?>
-    <?php // Aqui usamos o echo como se fosse um "print"
-    //Usamos o strong para deixar em negrito
-    //E usamos o "<br>" para quebrar linha?>
-    
-</body>
+    ?>
+ </body>
 </html>
