@@ -1,44 +1,39 @@
+<?php 
+$empresa = "JB Nails";
+echo "Nome da empresa: $empresa<br>";
+var_dump($empresa); 
+?>
+
+
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Body Prime</title>
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Como usar $ como variável<br> Como usar "var_dump </title>
 </head>
 <body>
-    <h1>Body Prime</h1>
-    <p>Melhor academia para você e sua família</p>
-   <?php 
-            $empresa = "Body Prime"; 
-            $ValorMen = 159.99;  
-            $DiasFun = 7; 
-            echo "O nome da Academia ideal para você é: $empresa<br>";
-            echo "O valor da nossa mensalidade mensal é de: $ValorMen<br>";
-            echo "Dias que a academia está funcionando/ativa: $DiasFun<br>";
-   ?>     
-    <br>
-    <h1>Cálculos da empresa</h1>
-    <?php 
-        $anoAtual = 2026; //Ano atual
-        $anoFundacao = 2000;  //Ano da fundação
+    <pre>
+        <?php 
+            $empresa = "JB Nails"; //Isso é uma string
+            $NumFun = 10;  //Isso é um inteiro
+            $ValorMer = 3456.87;  //Isso é um float
+            $ativa = true;  //Isso é um booleano //Booleano é verdadeiro/falso
+            var_dump($empresa); //var_dump é utilizado para exibir o tipo e o conteúdo da variável utilizado para análises e testes;
+            var_dump($NumFun);
+            var_dump($ValorMer);
+            var_dump($ativa);
+            // %empresa = "XYA", //Posso mudar o nome da variável, por ser uma variável
+            // echo 'Python é "Sabor" progamação!'; //Para aparecer as aspas é preciso colocar aspa sozinha na mensagem inteira
+            echo "O nome da empresa é: $empresa<br>";
+            echo "Quantidade de Funcionários: $NumFun<br>";
+            echo "Empresa ativa?: $ativa<br>";
+            echo "Valor de mercado R$; $ValorMer<br>";
+            echo "Empresa Ativa?: " , $ativa ? "Sim": "Não" , 
+            "<br>"; //Ternário ","  Concatena , variável ? Verdadeiro:Falso
+            define("nomeEmpresa","MinhaEmpresaMinhaVida")
+        ?> 
 
-        $FunContrat = 30;  //Quantidade de funcionários contratados
-        $FunDemit = 10; //Quantidade de funcionários demitidos
-
-        $idadeEmpresa = $anoAtual - $anoFundacao;
-
-        $QuantFuncionarios = $FunContrat - $FunDemit;
-        
-        //Calculo aritmétrico com concatenação sobre quantos anos a empresa tem
-        echo "A empresa tem: ". $anoAtual - $anoFundacao. " anos<br>";
-
-        //Calculo artmétrico com concatenação sobre quantos funcionários tem atualmente
-        echo "Teria: ". $FunContrat + $FunDemit. " funcionários na empresa caso não tivesse ocorridos demissões:<br>";
-        
-        //Comparação
-        echo $QuantFuncionarios > 5 ? "Mais que 5":"Menor que 5";
-        
-    
-    ?>
- </body>
+    </pre>
+</body>
 </html>
